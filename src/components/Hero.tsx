@@ -5,9 +5,9 @@ import { ArrowDown, Download } from "lucide-react";
 import { SplitText } from "./SplitText";
 
 const roles = [
-  "Data Science & AI Enthusiast",
-  "Machine Learning Engineer",
-  "Python Developer",
+  "AI & ML Engineer",
+  "LLM & RAG Systems Builder",
+  "End-to-End ML Pipeline Dev",
   "CSE Student @ DIU",
   "Problem Solver",
 ];
@@ -65,7 +65,7 @@ export default function Hero() {
           >
             <span className="w-2 h-2 rounded-full bg-[#00e5c8] animate-pulse" />
             <span className="text-xs text-[#00e5c8] font-mono uppercase tracking-widest">
-              Open to Opportunities · Dhaka, Bangladesh
+              AI Intern @ CodeAlpha · Open to Opportunities
             </span>
           </motion.div>
 
@@ -96,9 +96,8 @@ export default function Hero() {
             transition={{ delay: 0.6, duration: 0.8 }}
             className="mt-8 max-w-2xl mx-auto text-gray-400 text-base md:text-lg font-light leading-relaxed"
           >
-            Passionate CSE student at Daffodil International University, specializing in Data Science.
-            Building intelligent systems at the intersection of <span className="text-[#00e5c8]">AI, ML, and Data Engineering</span> to
-            solve real-world challenges with data-driven innovation.
+            Building <span className="text-[#00e5c8]">production-ready AI systems</span> — LLM apps, RAG pipelines, and
+            end-to-end ML solutions that solve real-world problems. Always building. Always shipping. ⚡
           </motion.p>
 
           {/* CTA Buttons */}
@@ -127,7 +126,7 @@ export default function Hero() {
               className="px-8 py-4 border-2 border-[#f5a623]/70 text-[#f5a623] hover:bg-[#f5a623]/10 font-bold uppercase tracking-widest transition-all glass-glow-gold rounded-md text-sm font-mono flex items-center gap-2 justify-center"
             >
               <Download size={16} />
-              Download Resume 
+              Download Resume
             </a>
           </motion.div>
 
