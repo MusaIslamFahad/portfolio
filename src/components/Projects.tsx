@@ -1,56 +1,104 @@
 "use client";
 import { motion } from "framer-motion";
-import { ExternalLink, Github, TrendingUp, Plane, Heart } from "lucide-react";
+import { ExternalLink, Github, TrendingUp, Plane, Heart, Search, Bot, Newspaper } from "lucide-react";
 
 export default function Projects() {
   const projects = [
     {
-      title: "Crude Oil Price Analysis & Forecasting",
-      subtitle: "1970 – 2026",
+      title: "DeepTrace",
+      subtitle: "AI Image Provenance Detection",
       description:
-        "End-to-end time-series forecasting and geopolitical impact analysis. Analyzed 56 years of WTI crude oil prices with deep EDA, seasonal decomposition, and quantified the impact of 10 major geopolitical events using event-study methodology.",
-      icon: <TrendingUp size={24} className="text-[#00e5c8]" />,
-      tags: ["Python", "Pandas", "NumPy", "Statsmodels", "Prophet", "TensorFlow/Keras", "Plotly", "Streamlit", "ARIMA", "LSTM"],
-      github: "https://github.com/MusaIslamFahad/Crude_Oil_Price_Analysis_and_Forecasting-1970-2026-",
-      live: "https://musaislamfahad-oil-dashboard.streamlit.app/",
-      highlight: true,
+        "Multi-generator AI image detector supporting Stable Diffusion, Midjourney, DALL·E 3, Flux, and more. Features Grad-CAM visual explainability to highlight decision regions, served via a production-grade async FastAPI + Celery + Docker architecture.",
+      icon: <Search size={24} className="text-[#00e5c8]" />,
+      tags: ["Python", "PyTorch", "FastAPI", "Celery", "Docker", "Grad-CAM", "Computer Vision"],
+      github: "https://github.com/MusaIslamFahad/deeptrace",
+      live: "https://deeptrace-image.vercel.app/",
       badge: "Live Demo ↗",
+      featured: true,
       glow: "hover:shadow-[0_0_40px_rgba(0,229,200,0.2)]",
       border: "hover:border-[#00e5c8]/50",
       accentColor: "text-[#00e5c8]",
       accentBg: "bg-[#00e5c8]/10",
     },
     {
-      title: "Global AI Travel Guide",
-      subtitle: "AI-Powered Desktop Assistant",
+      title: "LangGraph Customer Support Agent",
+      subtitle: "Stateful Multi-Agent System",
       description:
-        "Intelligent desktop travel assistant powered by GPT-4o-mini with interactive map visualization and automatic Wikipedia image fetching. Features threaded AI responses and light/dark theme support.",
-      icon: <Plane size={24} className="text-[#f5a623]" />,
-      tags: ["Python", "OpenAI GPT-4o-mini", "Tkinter", "TkinterMapView", "Geopy", "Pillow", "Wikipedia API"],
-      github: "https://github.com/MusaIslamFahad/Global_AI_Travel_Guide",
+        "Intelligent stateful agent that classifies queries, analyzes sentiment, routes to specialist sub-agents, and auto-escalates when needed. Built with conditional graph-based routing and fully tested with pytest.",
+      icon: <Bot size={24} className="text-[#f5a623]" />,
+      tags: ["Python", "LangChain", "LangGraph", "OpenAI", "pytest"],
+      github: "https://github.com/MusaIslamFahad/langgraph-customer-support-agent",
       live: "",
-      highlight: false,
       badge: null,
+      featured: false,
       glow: "hover:shadow-[0_0_40px_rgba(245,166,35,0.15)]",
       border: "hover:border-[#f5a623]/40",
       accentColor: "text-[#f5a623]",
       accentBg: "bg-[#f5a623]/10",
     },
     {
-      title: "Sleep Disorder Prediction",
-      subtitle: "ML Classification Model",
+      title: "NewsSense AI",
+      subtitle: "Full-Stack NLP News Understanding",
       description:
-        "Machine learning classification model for health risk assessment. Built a complete ML pipeline including preprocessing, EDA, and feature engineering to identify risk of sleep disorders using health and lifestyle data.",
-      icon: <Heart size={24} className="text-purple-400" />,
-      tags: ["Python", "Pandas", "NumPy", "Scikit-learn", "Matplotlib", "Seaborn", "Logistic Regression", "Random Forest", "SVM"],
-      github: "https://github.com/MusaIslamFahad/Sleep_Disorder_Prediction",
-      live: "",
-      highlight: false,
-      badge: null,
+        "Classifies headlines into 10 categories, detects sentiment, and extracts named entities in ~2–3 seconds with 3 transformer models running in parallel. Zero-shot classification with BART, animated confidence visualization, and deployed live on Vercel.",
+      icon: <Newspaper size={24} className="text-purple-400" />,
+      tags: ["Python", "Hugging Face", "BART", "Next.js", "FastAPI", "Vercel", "NLP"],
+      github: "https://github.com/MusaIslamFahad/newssense-ai",
+      live: "https://newssenseai.vercel.app/",
+      badge: "Live Demo ↗",
+      featured: false,
       glow: "hover:shadow-[0_0_40px_rgba(168,85,247,0.15)]",
       border: "hover:border-purple-500/40",
       accentColor: "text-purple-400",
       accentBg: "bg-purple-500/10",
+    },
+    {
+      title: "WTI Oil Price Forecasting",
+      subtitle: "End-to-End Time Series ML Project",
+      description:
+        "56-year WTI crude oil price analysis with geopolitical feature engineering, structural break detection, and multi-model forecasting using ARIMA, Prophet, and LSTM with walk-forward validation. Interactive Streamlit dashboard with live deployment.",
+      icon: <TrendingUp size={24} className="text-emerald-400" />,
+      tags: ["Python", "Pandas", "Statsmodels", "Prophet", "TensorFlow/Keras", "ARIMA", "LSTM", "Streamlit", "Plotly"],
+      github: "https://github.com/MusaIslamFahad/wti-oil-price-forecasting",
+      live: "https://musaislamfahad-oil-dashboard.streamlit.app/",
+      badge: "Live Dashboard ↗",
+      featured: false,
+      glow: "hover:shadow-[0_0_40px_rgba(52,211,153,0.15)]",
+      border: "hover:border-emerald-500/40",
+      accentColor: "text-emerald-400",
+      accentBg: "bg-emerald-500/10",
+    },
+    {
+      title: "AI Travel Guide",
+      subtitle: "Desktop AI Travel Assistant",
+      description:
+        "GPT-4o-mini powered desktop app for exploring cities worldwide with interactive Folium maps and real-time Wikipedia image integration. Features threaded AI responses and full light/dark theme support.",
+      icon: <Plane size={24} className="text-blue-400" />,
+      tags: ["Python", "OpenAI GPT-4o-mini", "Tkinter", "Folium", "Geopy", "Wikipedia API"],
+      github: "https://github.com/MusaIslamFahad/ai-travel-guide",
+      live: "",
+      badge: null,
+      featured: false,
+      glow: "hover:shadow-[0_0_40px_rgba(96,165,250,0.15)]",
+      border: "hover:border-blue-500/40",
+      accentColor: "text-blue-400",
+      accentBg: "bg-blue-500/10",
+    },
+    {
+      title: "Sleep Disorder Prediction",
+      subtitle: "Explainable ML Classification",
+      description:
+        "Predicts Insomnia, Sleep Apnea, or None from health & lifestyle data achieving 97.33% test accuracy. Full SHAP explainability, stratified cross-validation, and hyperparameter tuning across multiple classifiers.",
+      icon: <Heart size={24} className="text-rose-400" />,
+      tags: ["Python", "Scikit-learn", "SHAP", "Pandas", "Matplotlib", "Seaborn", "Random Forest", "SVM"],
+      github: "https://github.com/MusaIslamFahad/sleep-disorder-prediction",
+      live: "",
+      badge: null,
+      featured: false,
+      glow: "hover:shadow-[0_0_40px_rgba(251,113,133,0.15)]",
+      border: "hover:border-rose-500/40",
+      accentColor: "text-rose-400",
+      accentBg: "bg-rose-500/10",
     },
   ];
 
@@ -71,32 +119,66 @@ export default function Projects() {
           <div className="h-px w-24 bg-gradient-to-r from-[#00e5c8] to-[#f5a623] rounded-full" />
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {/* Featured project takes more space on first slot */}
-          {projects.map((project, index) => (
+        {/* Featured project — full width row */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ duration: 0.5 }}
+          className={`glass rounded-2xl p-7 border border-white/8 transition-all duration-500 flex flex-col bg-[#050c12]/40 mb-8 ${projects[0].border} ${projects[0].glow}`}
+        >
+          <div className="flex justify-between items-start mb-6">
+            <div className={`p-3 ${projects[0].accentBg} glass rounded-xl inline-block border border-white/10`}>
+              {projects[0].icon}
+            </div>
+            <div className="flex gap-3 items-center">
+              {projects[0].live && (
+                <a href={projects[0].live} target="_blank" rel="noopener noreferrer"
+                  className={`text-xs font-mono ${projects[0].accentColor} border border-current/30 px-3 py-1.5 rounded-full hover:bg-current/10 transition-colors`}>
+                  {projects[0].badge}
+                </a>
+              )}
+              <a href={projects[0].github} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+                <Github size={20} />
+              </a>
+              {projects[0].live && (
+                <a href={projects[0].live} target="_blank" rel="noopener noreferrer" className={`${projects[0].accentColor} hover:opacity-70 transition-opacity`}>
+                  <ExternalLink size={20} />
+                </a>
+              )}
+            </div>
+          </div>
+          <div className="mb-4">
+            <h3 className="text-xl font-bold text-white mb-1" style={{ fontFamily: "var(--font-display)" }}>{projects[0].title}</h3>
+            <p className={`text-xs font-mono ${projects[0].accentColor}/70 uppercase tracking-widest`}>{projects[0].subtitle}</p>
+          </div>
+          <p className="text-gray-400 mb-6 leading-relaxed text-sm font-mono">{projects[0].description}</p>
+          <div className="flex flex-wrap gap-2 mt-auto pt-5 border-t border-white/5">
+            {projects[0].tags.map((tag, i) => (
+              <span key={i} className="text-xs font-mono text-gray-400 bg-white/4 px-2.5 py-1 rounded-md border border-white/8">{tag}</span>
+            ))}
+          </div>
+        </motion.div>
+
+        {/* Remaining 5 projects in 3-col grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {projects.slice(1).map((project, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.5, delay: index * 0.15 }}
-              className={`glass rounded-2xl p-7 border border-white/8 transition-all duration-500 flex flex-col h-full bg-[#050c12]/40 ${project.border} ${project.glow} ${
-                index === 0 ? "lg:col-span-2" : ""
-              }`}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className={`glass rounded-2xl p-7 border border-white/8 transition-all duration-500 flex flex-col h-full bg-[#050c12]/40 ${project.border} ${project.glow}`}
             >
-              {/* Header */}
               <div className="flex justify-between items-start mb-6">
                 <div className={`p-3 ${project.accentBg} glass rounded-xl inline-block border border-white/10`}>
                   {project.icon}
                 </div>
                 <div className="flex gap-3 items-center">
                   {project.live && (
-                    <a
-                      href={project.live}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`text-xs font-mono ${project.accentColor} border border-current/30 px-3 py-1.5 rounded-full hover:bg-current/10 transition-colors`}
-                    >
+                    <a href={project.live} target="_blank" rel="noopener noreferrer"
+                      className={`text-xs font-mono ${project.accentColor} border border-current/30 px-3 py-1.5 rounded-full hover:bg-current/10 transition-colors`}>
                       {project.badge}
                     </a>
                   )}
@@ -112,22 +194,14 @@ export default function Projects() {
                   )}
                 </div>
               </div>
-
-              {/* Title */}
               <div className="mb-4">
                 <h3 className="text-xl font-bold text-white mb-1" style={{ fontFamily: "var(--font-display)" }}>{project.title}</h3>
                 <p className={`text-xs font-mono ${project.accentColor}/70 uppercase tracking-widest`}>{project.subtitle}</p>
               </div>
-
-              {/* Description */}
               <p className="text-gray-400 mb-6 flex-grow leading-relaxed text-sm font-mono">{project.description}</p>
-
-              {/* Tags */}
               <div className="flex flex-wrap gap-2 mt-auto pt-5 border-t border-white/5">
                 {project.tags.map((tag, i) => (
-                  <span key={i} className="text-xs font-mono text-gray-400 bg-white/4 px-2.5 py-1 rounded-md border border-white/8">
-                    {tag}
-                  </span>
+                  <span key={i} className="text-xs font-mono text-gray-400 bg-white/4 px-2.5 py-1 rounded-md border border-white/8">{tag}</span>
                 ))}
               </div>
             </motion.div>
