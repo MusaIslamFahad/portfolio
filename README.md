@@ -1,6 +1,6 @@
-# 🌐 Md Musa Islam Fahad (Personal Portfolio)
-
 <div align="center">
+
+# 🌐 Md Musa Islam Fahad (Personal Portfolio)
 
 ![Portfolio Preview](https://img.shields.io/badge/Status-Live-00e5c8?style=for-the-badge&logo=vercel&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-16.2-black?style=for-the-badge&logo=next.js&logoColor=white)
