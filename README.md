@@ -12,7 +12,7 @@
 
 **A modern, animated, dark-themed portfolio website built with Next.js 16, TypeScript, Tailwind CSS v4, and Framer Motion.**
 
-[🚀 Live Demo](https://musaislamfahad.vercel.app/) &nbsp;·&nbsp; [📬 Contact Me](mailto:musa.islam.fahad@gmail.com) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/md-musa-islam-fahad-b18759249/) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/MusaIslamFahad)
+### 🌐 [Live Demo](https://musaislamfahad.vercel.app) &nbsp;·&nbsp; 📬 [Contact Me](mailto:musa.islam.fahad@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/md-musa-islam-fahad-b18759249/) &nbsp;·&nbsp; 🐙 [GitHub](https://github.com/MusaIslamFahad)
 
 </div>
 
@@ -20,15 +20,15 @@
 
 ## ✨ Features
 
-- **Animated Particle Background** — Interactive tsParticles network with teal/gold color theme
-- **Typewriter Effect** — Multi-role cycling text animation in the hero section
-- **Framer Motion Animations** — Smooth scroll-triggered entrance animations throughout
-- **Dark / Light Theme Toggle** — Persistent theme switching via `next-themes`
-- **Fully Responsive** — Mobile-first layout that works across all screen sizes
-- **7 Complete Sections** — Home, About, Experience, Education, Skills, Projects, Certifications & Contact
-- **Contact Form** — Mailto-powered contact form with subject and message fields
-- **SEO Ready** — Next.js Metadata API with custom title and description
-- **Space Mono + Syne Fonts** — Distinctive monospace + display font pairing via Google Fonts
+- **Animated Particle Background**: Interactive tsParticles network with teal/gold color theme
+- **Typewriter Effect**: Multi-role cycling text animation in the hero section
+- **Framer Motion Animations**: Smooth scroll-triggered entrance animations throughout
+- **Dark / Light Theme Toggle**: Persistent theme switching via `next-themes`
+- **Fully Responsive**: Mobile-first layout that works across all screen sizes
+- **7 Complete Sections**: Home, About, Experience, Education, Skills, Projects, Certifications & Contact
+- **Contact Form**: Mailto-powered contact form with subject and message fields
+- **SEO Ready**: Next.js Metadata API with custom title and description
+- **Space Mono + Syne Fonts**: Distinctive monospace + display font pairing via Google Fonts
 
 ---
 
@@ -76,8 +76,8 @@ portfolio-fahad/
 | [tsParticles](https://particles.js.org/) | 3.x | Interactive particle background |
 | [Lucide React](https://lucide.dev/) | 0.577 | Icon library |
 | [next-themes](https://github.com/pacocoursey/next-themes) | 0.4.6 | Theme management |
-| [Space Mono](https://fonts.google.com/specimen/Space+Mono) | — | Monospace body font |
-| [Syne](https://fonts.google.com/specimen/Syne) | — | Display/heading font |
+| [Space Mono](https://fonts.google.com/specimen/Space+Mono) | - | Monospace body font |
+| [Syne](https://fonts.google.com/specimen/Syne) | - | Display/heading font |
 
 ---
 
@@ -87,7 +87,7 @@ portfolio-fahad/
 
 Make sure you have the following installed:
 
-- [Node.js](https://nodejs.org/) — v18 or higher
+- [Node.js](https://nodejs.org/) - v18 or higher
 - [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
 
 ### Installation
@@ -126,7 +126,7 @@ npm start
 
 The easiest way to deploy this portfolio is via [Vercel](https://vercel.com/).
 
-**Option 1 — Vercel CLI**
+**Option 1 - Vercel CLI**
 
 ```bash
 # Install Vercel CLI globally
@@ -137,13 +137,13 @@ cd portfolio-fahad
 vercel
 ```
 
-**Option 2 — Vercel Dashboard**
+**Option 2 - Vercel Dashboard**
 
 1. Push this repo to GitHub
 2. Go to [vercel.com](https://vercel.com) → **New Project**
 3. Import your GitHub repository
 4. Set the **Root Directory** to `portfolio-fahad` (if using the zip structure)
-5. Click **Deploy** — it's live in under a minute ✅
+5. Click **Deploy** - it's live in under a minute ✅
 
 > ⚠️ **Important:** If you get a `404: NOT_FOUND` error on Vercel, go to **Project Settings → General → Root Directory** and set it to the folder containing `package.json`.
 
@@ -174,10 +174,10 @@ All personal information is hardcoded inside the component files under `src/comp
 |---|---|---|
 | 01 | **Hero** | Name, typewriter role animation, stats, CTA buttons |
 | 02 | **About** | Bio summary, contact details, availability status |
-| 03 | **Experience** | Campus Ambassador roles on an animated timeline |
+| 03 | **Experience** | CodeAlpha AI Intern + Campus Ambassador roles on an animated timeline |
 | 04 | **Education** | BSc DIU, HSC, SSC with GPA badges |
-| 05 | **Skills** | 6 skill categories: Programming, ML/AI, Libraries, Databases, Tools, Soft Skills |
-| 06 | **Projects** | Crude Oil Forecasting (live demo), AI Travel Guide, Sleep Disorder Prediction |
+| 05 | **Skills** | 7 skill categories: Programming & Web, ML/AI, LLMs & Generative AI, Libraries & Frameworks, Databases, Tools, Soft Skills |
+| 06 | **Projects** | 6 featured projects: DeepTrace (live), NewsSense AI (live), WTI Oil Forecasting (live), LangGraph Agent, AI Travel Guide, Sleep Disorder Prediction |
 | 07 | **Certifications** | Microsoft, Ostad, Duke University credentials |
 | 08 | **Contact** | Contact info + mailto-powered message form |
 
