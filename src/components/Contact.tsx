@@ -3,6 +3,14 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, MapPin, Send } from "lucide-react";
 
+function KaggleIcon({ size = 20 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.336z"/>
+    </svg>
+  );
+}
+
 export default function Contact() {
   const [formData, setFormData] = useState({ name: "", email: "", subject: "", message: "" });
 
@@ -33,6 +41,7 @@ export default function Contact() {
   const socials = [
     { icon: <Github size={20} />, href: "https://github.com/MusaIslamFahad", label: "GitHub", color: "hover:text-white hover:border-white" },
     { icon: <Linkedin size={20} />, href: "https://www.linkedin.com/in/md-musa-islam-fahad-b18759249/", label: "LinkedIn", color: "hover:text-blue-400 hover:border-blue-400" },
+    { icon: <KaggleIcon size={20} />, href: "https://www.kaggle.com/mdmusaislamfahad01", label: "Kaggle", color: "hover:text-[#20beff] hover:border-[#20beff]" },
     { icon: <Mail size={20} />, href: "mailto:musa.islam.fahad@gmail.com", label: "Email", color: "hover:text-[#00e5c8] hover:border-[#00e5c8]" },
   ];
 
@@ -69,7 +78,8 @@ export default function Contact() {
               Let&apos;s build something great together.
             </h3>
             <p className="text-gray-400 mb-10 leading-relaxed text-sm font-mono">
-              I&apos;m always open to discussing data science projects, AI collaborations, internships, or just having a great conversation about technology and innovation.
+              I&apos;m always open to discussing AI projects, LLM collaborations, internships, or just having a great
+              conversation about technology and real-world impact.
             </p>
 
             <div className="space-y-5 mb-10">
@@ -94,7 +104,7 @@ export default function Contact() {
 
             <div className="pt-8 border-t border-white/8">
               <p className="text-xs font-mono text-gray-500 uppercase tracking-widest mb-5">Find me on</p>
-              <div className="flex gap-4">
+              <div className="flex gap-4 flex-wrap">
                 {socials.map((link, i) => (
                   <a
                     key={i}
