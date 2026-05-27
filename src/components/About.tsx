@@ -2,6 +2,15 @@
 import { motion } from "framer-motion";
 import { User, MapPin, Mail, Globe, Github, Linkedin } from "lucide-react";
 
+// Kaggle SVG icon as a component
+function KaggleIcon({ size = 18 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.336z"/>
+    </svg>
+  );
+}
+
 export default function About() {
   const info = [
     { icon: <MapPin size={16} className="text-[#00e5c8]" />, label: "Location", value: "Mirpur, Dhaka-1216, Bangladesh" },
@@ -12,6 +21,7 @@ export default function About() {
   const links = [
     { icon: <Github size={18} />, label: "GitHub", href: "https://github.com/MusaIslamFahad", color: "hover:text-white hover:border-white" },
     { icon: <Linkedin size={18} />, label: "LinkedIn", href: "https://www.linkedin.com/in/md-musa-islam-fahad-b18759249/", color: "hover:text-blue-400 hover:border-blue-400" },
+    { icon: <KaggleIcon size={18} />, label: "Kaggle", href: "https://www.kaggle.com/mdmusaislamfahad01", color: "hover:text-[#20beff] hover:border-[#20beff]" },
   ];
 
   return (
@@ -46,14 +56,21 @@ export default function About() {
                 </div>
                 <h3 className="text-lg font-bold font-mono text-[#00e5c8] tracking-widest uppercase">Summary</h3>
               </div>
-              <p className="text-gray-300 leading-relaxed text-sm mb-6">
-                Passionate and curious learner with strong foundations in <span className="text-[#00e5c8]">Python, statistics,</span> and
-                problem-solving. Deeply interested and dedicated in <span className="text-[#00e5c8]">data science, machine learning,</span> and
-                AI — aiming to apply innovative solutions to real-world challenges.
+              <p className="text-gray-300 leading-relaxed text-sm mb-4">
+                I build <span className="text-[#00e5c8]">intelligent, production-ready AI systems</span> — not just notebooks.
+                Currently pursuing a B.Sc. in Computer Science & Engineering (Major in Data Science) at{" "}
+                <span className="text-[#00e5c8]">Daffodil International University</span> and interning as an AI Engineer at{" "}
+                <span className="text-[#f5a623]">CodeAlpha</span>.
+              </p>
+              <p className="text-gray-400 leading-relaxed text-sm mb-4">
+                I focus on designing <span className="text-[#00e5c8]">end-to-end ML pipelines</span>, LLM applications and{" "}
+                <span className="text-[#00e5c8]">RAG systems</span> that solve real-world problems across NLP, Computer Vision,
+                and Time Series domains.
               </p>
               <p className="text-gray-400 leading-relaxed text-sm">
-                Seeking to contribute to impactful projects, grow with forward-thinking teams, and lead future initiatives
-                in <span className="text-[#f5a623]">intelligent systems</span> and <span className="text-[#f5a623]">data-driven innovation.</span>
+                Beyond technical work, I serve as{" "}
+                <span className="text-[#f5a623]">Campus Ambassador at Innovator Youth</span> and actively contribute to
+                DIU&apos;s Data Science & NLP clubs — sharpening my ability to communicate complex ideas and lead initiatives.
               </p>
 
               {/* Social Links */}
@@ -121,7 +138,7 @@ export default function About() {
                 <span className="w-3 h-3 rounded-full bg-[#00e5c8] animate-pulse flex-shrink-0" />
                 <div>
                   <p className="text-xs font-mono text-[#00e5c8]/70 uppercase tracking-widest">Status</p>
-                  <p className="text-sm text-[#00e5c8] font-mono font-bold">Available for internships & projects</p>
+                  <p className="text-sm text-[#00e5c8] font-mono font-bold">Available for internships & collaborations</p>
                 </div>
               </div>
             </motion.div>
