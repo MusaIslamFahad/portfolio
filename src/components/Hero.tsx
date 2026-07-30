@@ -65,7 +65,7 @@ export default function Hero() {
           >
             <span className="w-2 h-2 rounded-full bg-[#00e5c8] animate-pulse" />
             <span className="text-xs text-[#00e5c8] font-mono uppercase tracking-widest">
-              AI Intern @ CodeAlpha · Open to Opportunities
+              AI Intern @ FlyRank AI · Open to Opportunities
             </span>
           </motion.div>
 
@@ -96,7 +96,7 @@ export default function Hero() {
             transition={{ delay: 0.6, duration: 0.8 }}
             className="mt-8 max-w-2xl mx-auto text-gray-400 text-base md:text-lg font-light leading-relaxed"
           >
-            Building <span className="text-[#00e5c8]">production-ready AI systems</span> — LLM apps, RAG pipelines, and
+            Building <span className="text-[#00e5c8]">production-ready AI systems</span>  LLM apps, RAG pipelines, and
             end-to-end ML solutions that solve real-world problems. Always building. Always shipping. ⚡
           </motion.p>
 
