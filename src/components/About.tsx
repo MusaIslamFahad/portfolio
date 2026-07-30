@@ -57,10 +57,10 @@ export default function About() {
                 <h3 className="text-lg font-bold font-mono text-[#00e5c8] tracking-widest uppercase">Summary</h3>
               </div>
               <p className="text-gray-300 leading-relaxed text-sm mb-4">
-                I build <span className="text-[#00e5c8]">intelligent, production-ready AI systems</span> — not just notebooks.
+                I build <span className="text-[#00e5c8]">intelligent, production-ready AI systems</span> not just notebooks.
                 Currently pursuing a B.Sc. in Computer Science & Engineering (Major in Data Science) at{" "}
                 <span className="text-[#00e5c8]">Daffodil International University</span> and interning as an AI Engineer at{" "}
-                <span className="text-[#f5a623]">CodeAlpha</span>.
+                <span className="text-[#f5a623]">FlyRank AI</span>.
               </p>
               <p className="text-gray-400 leading-relaxed text-sm mb-4">
                 I focus on designing <span className="text-[#00e5c8]">end-to-end ML pipelines</span>, LLM applications and{" "}
@@ -70,7 +70,7 @@ export default function About() {
               <p className="text-gray-400 leading-relaxed text-sm">
                 Beyond technical work, I serve as{" "}
                 <span className="text-[#f5a623]">Campus Ambassador at Innovator Youth</span> and actively contribute to
-                DIU&apos;s Data Science & NLP clubs — sharpening my ability to communicate complex ideas and lead initiatives.
+                DIU&apos;s Data Science & NLP clubs - sharpening my ability to communicate complex ideas and lead initiatives.
               </p>
 
               {/* Social Links */}
