@@ -5,50 +5,66 @@ import { Briefcase, Calendar, ChevronRight } from "lucide-react";
 export default function Experience() {
   const experiences = [
     {
-      title: "Artificial Intelligence Intern",
-      company: "CodeAlpha",
-      companyUrl: "https://www.codealpha.tech/",
-      period: "May 2026 – Jun 2026",
-      type: "Internship · AI Engineering",
+      title: "Research Executive",
+      company: "IQC Security Consultancy",
+      companyUrl: "",
+      period: "Dec 2026 – Present",
+      type: "Research · Ermont, France",
       color: "border-[#00e5c8]",
       iconColor: "text-[#00e5c8]",
       bgColor: "bg-[#00e5c8]/10",
       badgeColor: "bg-[#00e5c8]/10 border-[#00e5c8]/30 text-[#00e5c8]",
       achievements: [
-        "Engineered 2+ end-to-end AI projects spanning NLP and Computer Vision domains, including a Language Translation Tool and an FAQ Chatbot, applying real-world ML workflows and deep learning techniques.",
-        "Documented and deployed complete source code on GitHub following professional version control practices, and presented project walkthroughs on LinkedIn, building a public portfolio of applied AI solutions.",
-        "Collaborated in a structured mentorship-driven environment, gaining hands-on experience in AI model development, data preprocessing, and real-time systems under expert guidance within a one-month intensive program.",
+        "Joined a global security management training and consultancy firm known for ASIS certification preparation (CPP, PSP, PCI), serving professionals across 70+ countries.",
       ],
     },
     {
-      title: "Campus Ambassador",
-      company: "Innovator Youth",
-      companyUrl: "https://innovatoryouth.com/",
-      period: "May 2025 – Present",
-      type: "Part-time · Leadership",
+      title: "Research Executive",
+      company: "Miiz Lab",
+      companyUrl: "",
+      period: "Nov 2026 – Present",
+      type: "Research · Bangladesh",
       color: "border-[#f5a623]",
       iconColor: "text-[#f5a623]",
       bgColor: "bg-[#f5a623]/10",
       badgeColor: "bg-[#f5a623]/10 border-[#f5a623]/30 text-[#f5a623]",
       achievements: [
-        "Launched 3+ collaborative platforms for student projects in climate tech and AI, engaging 100+ participants.",
-        "Organized 5+ workshops on design thinking, entrepreneurship, and leadership, empowering 200+ students.",
-        "Launched a mentorship program linking 50+ students with industry professionals to foster leadership and career growth.",
+        "Designed and trained LungCANet, a multi-scale convolutional attention network built from scratch for three-class lung cancer CT classification, reaching 98.17% accuracy and 0.9999 macro AUC-ROC on a held-out 109-image test set.",
+        "Developed LungCANet-Lite using Ghost modules and Coordinate Attention: 97.27% accuracy with 581,503 parameters (74.3% fewer than MobileNetV2) and 100% malignant sensitivity.",
+        "Ran a six-model comparative study under identical protocols with Grad-CAM explainability across all full-size models.",
+        "Built a research web interface for uploading a CT slice and viewing predictions, Grad-CAM explanations and per-class confidence without writing code.",
+      ],
+    },
+    {
+      title: "Backend AI Engineer Intern",
+      company: "FlyRank AI",
+      companyUrl: "",
+      period: "Jun 2026 – Nov 2026",
+      type: "Internship · Bangladesh",
+      color: "border-blue-500",
+      iconColor: "text-blue-400",
+      bgColor: "bg-blue-500/10",
+      badgeColor: "bg-blue-500/10 border-blue-500/30 text-blue-400",
+      achievements: [
+        "Built an image-to-article matching API (FastAPI, PostgreSQL, Gemini/Ollama) with a mismatch guard that rejects look-alikes, achieving 88% top-1 precision on a labeled evaluation set.",
+        "Made the pipeline production-ready and auditable with a Postgres-backed job queue, retries and dead-letter handling, schema validation, and token, latency and cost logging, covered by 180+ automated tests.",
+        "Built an idempotent scraping pipeline with retries, jitter and caching that collects exactly 60 book records on every run.",
+        "Containerized a FastAPI + PostgreSQL + Redis stack and swapped the storage layer by changing only one file.",
       ],
     },
     {
       title: "Campus Ambassador",
-      company: "International Model United Nations",
+      company: "International Model United Nations Association (IMUNA)",
       companyUrl: "https://www.internationalmun.org/",
-      period: "Sep 2021 – Oct 2022",
-      type: "Part-time · Diplomacy",
+      period: "Sep 2021 – Oct 2021",
+      type: "Leadership · Dhaka",
       color: "border-purple-500",
       iconColor: "text-purple-400",
       bgColor: "bg-purple-500/10",
       badgeColor: "bg-purple-500/10 border-purple-500/30 text-purple-400",
       achievements: [
         "Promoted IMUN programs to 100+ peers, increasing participation in Model United Nations trainings.",
-        "Trained 10+ students for IMUN internships, preparing them for professional opportunities.",
+        "Trained students for IMUN internships, preparing 10+ peers for professional opportunities.",
         "Assisted in organizing workshops and events, supporting smooth execution of training sessions.",
       ],
     },
@@ -92,14 +108,18 @@ export default function Experience() {
                     <h3 className={`text-2xl font-bold text-white group-hover:${exp.iconColor.replace("text-", "text-")} transition-colors`} style={{ fontFamily: "var(--font-display)" }}>
                       {exp.title}
                     </h3>
-                    <a
-                      href={exp.companyUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-gray-400 hover:text-gray-200 transition-colors text-base font-mono"
-                    >
-                      {exp.company} ↗
-                    </a>
+                    {exp.companyUrl ? (
+                      <a
+                        href={exp.companyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-gray-400 hover:text-gray-200 transition-colors text-base font-mono"
+                      >
+                        {exp.company} ↗
+                      </a>
+                    ) : (
+                      <p className="text-gray-400 text-base font-mono">{exp.company}</p>
+                    )}
                   </div>
                   <div className="flex flex-col gap-2 items-start md:items-end">
                     <div className={`flex items-center gap-2 font-mono text-xs px-3 py-1.5 rounded-full border ${exp.badgeColor}`}>
