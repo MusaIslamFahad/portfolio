@@ -36,9 +36,9 @@ export default function Hero() {
   }, [displayText, isDeleting, roleIndex]);
 
   const stats = [
-    { label: "CGPA", value: "3.50" },
-    { label: "Projects", value: "10+" },
-    { label: "Certifications", value: "20+" },
+    { label: "CGPA", value: "3.51" },
+    { label: "Projects", value: "20+" },
+    { label: "Certifications", value: "40+" },
     { label: "Years Coding", value: "4+" },
   ];
 
