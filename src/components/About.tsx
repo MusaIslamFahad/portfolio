@@ -15,7 +15,7 @@ export default function About() {
   const info = [
     { icon: <MapPin size={16} className="text-[#00e5c8]" />, label: "Location", value: "Mirpur, Dhaka-1216, Bangladesh" },
     { icon: <Mail size={16} className="text-[#00e5c8]" />, label: "Email", value: "musa.islam.fahad@gmail.com", href: "mailto:musa.islam.fahad@gmail.com" },
-    { icon: <Globe size={16} className="text-[#f5a623]" />, label: "Languages", value: "Bangla (Native) · English (Professional)" },
+    { icon: <Globe size={16} className="text-[#f5a623]" />, label: "Languages", value: "Bangla (Native) · English (Professional) · German (Elementary)" },
   ];
 
   const links = [
@@ -58,9 +58,10 @@ export default function About() {
               </div>
               <p className="text-gray-300 leading-relaxed text-sm mb-4">
                 I build <span className="text-[#00e5c8]">intelligent, production-ready AI systems</span> not just notebooks.
-                Currently pursuing a B.Sc. in Computer Science & Engineering (Major in Data Science) at{" "}
-                <span className="text-[#00e5c8]">Daffodil International University</span> and interning as an AI Engineer at{" "}
-                <span className="text-[#f5a623]">FlyRank AI</span>.
+                After earning my B.Sc. in Computer Science & Engineering (Data Science) at{" "}
+                <span className="text-[#00e5c8]">Daffodil International University</span>, I moved from a Backend AI Engineer
+                internship at FlyRank AI into Research Executive roles at{" "}
+                <span className="text-[#f5a623]">IQC Security Consultancy</span> and <span className="text-[#f5a623]">Miiz Lab</span>.
               </p>
               <p className="text-gray-400 leading-relaxed text-sm mb-4">
                 I focus on designing <span className="text-[#00e5c8]">end-to-end ML pipelines</span>, LLM applications and{" "}
@@ -68,9 +69,8 @@ export default function About() {
                 and Time Series domains.
               </p>
               <p className="text-gray-400 leading-relaxed text-sm">
-                Beyond technical work, I serve as{" "}
-                <span className="text-[#f5a623]">Campus Ambassador at Innovator Youth</span> and actively contribute to
-                DIU&apos;s Data Science & NLP clubs - sharpening my ability to communicate complex ideas and lead initiatives.
+                Outside the code, my work as a <span className="text-[#f5a623]">campus ambassador</span> and in DIU&apos;s
+                Data Science & NLP club taught me how to explain hard ideas and lead.
               </p>
 
               {/* Social Links */}
@@ -138,7 +138,7 @@ export default function About() {
                 <span className="w-3 h-3 rounded-full bg-[#00e5c8] animate-pulse flex-shrink-0" />
                 <div>
                   <p className="text-xs font-mono text-[#00e5c8]/70 uppercase tracking-widest">Status</p>
-                  <p className="text-sm text-[#00e5c8] font-mono font-bold">Available for internships & collaborations</p>
+                  <p className="text-sm text-[#00e5c8] font-mono font-bold">Open to AI collaborations</p>
                 </div>
               </div>
             </motion.div>
