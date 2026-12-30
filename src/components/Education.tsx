@@ -10,7 +10,7 @@ export default function Education() {
       institution: "Daffodil International University",
       location: "Dhaka, Bangladesh",
       period: "Jan 2022 – Sep 2026",
-      gpa: "3.50 / 4.00",
+      gpa: "3.51 / 4.00",
       status: "Completed",
       highlight: true,
       color: "border-[#00e5c8]",
