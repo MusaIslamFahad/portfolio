@@ -16,7 +16,7 @@ const syne = Syne({
 
 export const metadata: Metadata = {
   title: "Md Musa Islam Fahad | AI & Data Science Portfolio",
-  description: "Portfolio of Md Musa Islam Fahad - Data Science & AI Enthusiast, CSE Student at Daffodil International University",
+  description: "Portfolio of Md Musa Islam Fahad - AI & ML Engineer and Research Executive building LLM apps, RAG systems and ML pipelines",
 };
 
 export default function RootLayout({
