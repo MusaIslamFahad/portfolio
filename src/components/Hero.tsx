@@ -8,7 +8,7 @@ const roles = [
   "AI & ML Engineer",
   "LLM & RAG Systems Builder",
   "End-to-End ML Pipeline Dev",
-  "CSE Student @ DIU",
+  "Research Executive",
   "Problem Solver",
 ];
 
@@ -65,7 +65,7 @@ export default function Hero() {
           >
             <span className="w-2 h-2 rounded-full bg-[#00e5c8] animate-pulse" />
             <span className="text-xs text-[#00e5c8] font-mono uppercase tracking-widest">
-              AI Intern @ FlyRank AI · Open to Opportunities
+              Research Executive @ IQC Security Consultancy
             </span>
           </motion.div>
 
