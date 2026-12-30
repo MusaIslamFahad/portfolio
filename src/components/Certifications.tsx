@@ -90,6 +90,21 @@ export default function Certifications() {
           ))}
         </div>
 
+        {/* Additional certifications */}
+        <div className="mt-10 flex flex-wrap justify-center gap-3">
+          {[
+            "Deep Learning for Text with PyTorch",
+            "Intro to AI",
+            "ChatGPT Basics, Usage and Prospects",
+            "Leadership Qualities",
+            "Certificate of Internship at IMUN",
+          ].map((name) => (
+            <span key={name} className="glass px-4 py-2 rounded-full border border-white/10 text-xs font-mono text-gray-300">
+              {name}
+            </span>
+          ))}
+        </div>
+
         {/* Drive link */}
         <motion.div
           initial={{ opacity: 0 }}
