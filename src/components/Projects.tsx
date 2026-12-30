@@ -1,6 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
-import { ExternalLink, Github, TrendingUp, Plane, Heart, Search, Bot, Newspaper } from "lucide-react";
+import { ExternalLink, Github, TrendingUp, Plane, Heart, Search, Bot, Newspaper, Activity } from "lucide-react";
 
 export default function Projects() {
   const projects = [
@@ -17,6 +17,22 @@ export default function Projects() {
       featured: true,
       glow: "hover:shadow-[0_0_40px_rgba(0,229,200,0.2)]",
       border: "hover:border-[#00e5c8]/50",
+      accentColor: "text-[#00e5c8]",
+      accentBg: "bg-[#00e5c8]/10",
+    },
+    {
+      title: "LungCANet",
+      subtitle: "Explainable Lung Cancer CT Classification",
+      description:
+        "Multi-scale convolutional attention network trained from scratch to classify lung CT slices as Benign, Malignant or Normal. 98.17% accuracy on a held-out 109-image test set, with Grad-CAM explainability.",
+      icon: <Activity size={24} className="text-[#00e5c8]" />,
+      tags: ["Python", "PyTorch", "CBAM", "Grad-CAM", "Computer Vision", "Medical Imaging"],
+      github: "",
+      live: "",
+      badge: null,
+      featured: false,
+      glow: "hover:shadow-[0_0_40px_rgba(0,229,200,0.15)]",
+      border: "hover:border-[#00e5c8]/40",
       accentColor: "text-[#00e5c8]",
       accentBg: "bg-[#00e5c8]/10",
     },
@@ -160,7 +176,7 @@ export default function Projects() {
           </div>
         </motion.div>
 
-        {/* Remaining 5 projects in 3-col grid */}
+        {/* Remaining projects in 3-col grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.slice(1).map((project, index) => (
             <motion.div
